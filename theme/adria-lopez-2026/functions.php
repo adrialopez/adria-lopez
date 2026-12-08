@@ -1,5 +1,5 @@
 <?php
-define( 'AL_VERSION', '2.1.0' );
+define( 'AL_VERSION', '2.2.1' );
 define( 'AL_EMAIL', 'hola@adria-lopez.com' );
 define( 'AL_LINKEDIN', 'https://linkedin.com/in/adrialopezmolina/' );
 define( 'AL_X', 'https://x.com/adrial_BCN' );
@@ -16,6 +16,7 @@ add_action( 'wp_enqueue_scripts', function () {
     wp_enqueue_script( 'al-main', $uri . '/assets/js/main.js', [], AL_VERSION, true );
 } );
 
+require_once get_template_directory() . '/inc/i18n.php';
 require_once get_template_directory() . '/inc/content.php';
 require_once get_template_directory() . '/inc/seo.php';
 if ( function_exists( 'acf_add_local_field_group' ) ) {
@@ -30,10 +31,6 @@ add_action( 'after_switch_theme', function () {
         }
     }
 } );
-
-function al_url( $slug = '' ) {
-    return esc_url( home_url( $slug ? '/' . $slug . '/' : '/' ) );
-}
 
 /** Imagen editable (campo ACF de la portada). Devuelve '' si no hay. */
 function al_image( $field ) {
@@ -71,3 +68,14 @@ add_action( 'template_redirect', function () {
         exit;
     }
 } );
+
+/** <img> con srcset a partir del campo ACF, para no servir el original en móvil. */
+function al_img( $field, $attr ) {
+    $v  = function_exists( 'get_field' ) ? get_field( $field, (int) get_option( 'page_on_front' ) ) : '';
+    $id = is_array( $v ) ? (int) $v['ID'] : ( is_numeric( $v ) ? (int) $v : attachment_url_to_postid( (string) $v ) );
+    if ( $id ) { return wp_get_attachment_image( $id, 'full', false, $attr ); }
+    if ( ! al_image( $field ) ) { return ''; }
+    $out = '<img src="' . esc_url( al_image( $field ) ) . '"';
+    foreach ( $attr as $k => $val ) { $out .= ' ' . $k . '="' . esc_attr( $val ) . '"'; }
+    return $out . '>';
+}

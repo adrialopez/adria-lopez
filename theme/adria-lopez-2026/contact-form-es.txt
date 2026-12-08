@@ -1,0 +1,8 @@
+[text* your-name akismet:author placeholder "Nombre"]
+[email* your-email akismet:author_email placeholder "Correo electrónico"]
+[text your-company placeholder "Empresa (opcional)"]
+[select* your-subject first_as_label "Tipo de consulta" "Oportunidad profesional" "Consultoría o proyecto" "Ponencia" "Docencia" "Otro"]
+[textarea* your-message placeholder "Mensaje"]
+[text your-website class:cf7-hp autocomplete:off tabindex:-1]
+[acceptance acceptance-privacy] He leído y acepto la <a href="/politica-privacidad/" target="_blank" rel="noopener">Política de Privacidad</a>. [/acceptance]
+[submit "Enviar mensaje"]

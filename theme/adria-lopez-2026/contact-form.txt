@@ -4,5 +4,5 @@
 [select* your-subject first_as_label "Type of enquiry" "Professional opportunity" "Consulting or project" "Speaking" "Teaching" "Other"]
 [textarea* your-message placeholder "Message"]
 [text your-website class:cf7-hp autocomplete:off tabindex:-1]
-[acceptance acceptance-privacy] He leído y acepto la <a href="/politica-privacidad/" target="_blank" rel="noopener">Política de Privacidad</a>. [/acceptance]
+[acceptance acceptance-privacy] I have read and accept the <a href="/politica-privacidad/" target="_blank" rel="noopener">Privacy Policy</a> (in Spanish). [/acceptance]
 [submit "Send message"]
