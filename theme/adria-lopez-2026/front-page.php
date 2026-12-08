@@ -21,7 +21,7 @@
       <p>Currently leading global digital media initiatives at SEAT &amp; CUPRA, while teaching, advising businesses and exploring new opportunities at the intersection of marketing and technology.</p>
     </div>
     <div class="about-stats">
-      <?php foreach ( [ '15+' => 'Years in digital marketing', '10+' => 'Years in education', '74' => 'Countries, SEAT network' ] as $n => $l ) : ?>
+      <?php foreach ( [ '15+' => 'Years in digital marketing', '10+' => 'Years in education marketing', '74' => 'Countries, SEAT network' ] as $n => $l ) : ?>
         <div><div class="stat-number"><?php echo esc_html( $n ); ?></div><div class="stat-label"><?php echo esc_html( $l ); ?></div></div>
       <?php endforeach; ?>
     </div>
