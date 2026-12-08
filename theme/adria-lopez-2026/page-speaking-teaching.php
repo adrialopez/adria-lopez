@@ -19,7 +19,7 @@ $talks = [
   <div class="ck-in">
     <p class="section-label">Teaching &amp; Education</p>
     <h2>Connecting the classroom to the real world of digital marketing.</h2>
-    <p class="al-lead">For more than a decade, I have combined my professional career with teaching, helping the next generation of digital professionals understand how marketing, technology and data work in practice.</p>
+    <p class="al-lead">Since 2019, I have combined my professional career with teaching, helping the next generation of digital professionals understand how marketing, technology and data work in practice.</p>
     <p class="al-lead">My approach is based on connecting academic knowledge with real business challenges, industry developments and practical applications.</p>
     <?php get_template_part( 'template-parts/schools' );
     al_list( [ 'Digital marketing strategy', 'Data-driven marketing', 'AI applied to marketing', 'Marketing analytics', 'Digital media and performance', 'Marketing technology', 'Business analytics' ], 'al-chips' ); ?>
