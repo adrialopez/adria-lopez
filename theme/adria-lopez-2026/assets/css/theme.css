@@ -417,3 +417,4 @@ body.menu-open .al-toggle { visibility: hidden; }
 }
 .home .ck-top:not(.scrolled) { background: linear-gradient(rgba(7, 7, 10, 0.85), rgba(7, 7, 10, 0)); }
 body.menu-open.home .ck-top { background: transparent; }
+.home .ck-top:not(.scrolled) { border-bottom-width: 0; }
