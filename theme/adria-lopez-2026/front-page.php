@@ -17,11 +17,11 @@
 <section>
   <div class="ck-in al-split">
     <div>
-      <p>With 15+ years of experience, I combine strategic vision with hands-on expertise in digital marketing, global media operations, marketing analytics and technology. I have led transformation initiatives, built data-driven marketing capabilities and managed projects across international markets.</p>
+      <p>With 20+ years of experience, I combine strategic vision with hands-on expertise in digital marketing, global media operations, marketing analytics and technology. I have led transformation initiatives, built data-driven marketing capabilities and managed projects across international markets.</p>
       <p>Currently leading global digital media initiatives at SEAT &amp; CUPRA, while teaching, advising businesses and exploring new opportunities at the intersection of marketing and technology.</p>
     </div>
     <div class="about-stats">
-      <?php foreach ( [ '15+' => 'Years in digital marketing', '10+' => 'Years in education marketing', '74' => 'Countries, SEAT network' ] as $n => $l ) : ?>
+      <?php foreach ( [ '20+' => 'Years of experience', '10+' => 'Years in education marketing', '74' => 'Countries, SEAT network' ] as $n => $l ) : ?>
         <div><div class="stat-number"><?php echo esc_html( $n ); ?></div><div class="stat-label"><?php echo esc_html( $l ); ?></div></div>
       <?php endforeach; ?>
     </div>

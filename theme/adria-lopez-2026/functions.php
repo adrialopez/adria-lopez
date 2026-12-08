@@ -1,5 +1,5 @@
 <?php
-define( 'AL_VERSION', '2.0.4' );
+define( 'AL_VERSION', '2.0.5' );
 define( 'AL_EMAIL', 'hola@adria-lopez.com' );
 define( 'AL_LINKEDIN', 'https://linkedin.com/in/adrialopezmolina/' );
 define( 'AL_X', 'https://x.com/adrial_BCN' );

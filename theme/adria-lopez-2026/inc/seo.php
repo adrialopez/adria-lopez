@@ -1,7 +1,7 @@
 <?php
 function al_meta() {
     if ( is_front_page() ) {
-        return [ 'title' => 'Adrià López | Digital Marketing, Media & Data Strategy', 'desc' => 'Digital marketing professional with 15+ years of experience in global media, data-driven marketing, analytics, MarTech and digital transformation.' ];
+        return [ 'title' => 'Adrià López | Digital Marketing, Media & Data Strategy', 'desc' => 'Digital marketing professional with 20+ years of experience in global media, data-driven marketing, analytics, MarTech and digital transformation.' ];
     }
     return is_page() ? ( al_pages()[ get_post_field( 'post_name', get_queried_object_id() ) ] ?? null ) : null;
 }
