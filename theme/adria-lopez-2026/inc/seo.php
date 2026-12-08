@@ -25,7 +25,7 @@ add_action( 'wp_head', function () {
         echo '<script type="application/ld+json">' . wp_json_encode( [
             '@context' => 'https://schema.org', '@type' => 'Person', 'name' => 'Adrià López', 'url' => home_url( '/' ), 'image' => $img,
             'jobTitle' => 'Global Digital Media Lead', 'worksFor' => [ '@type' => 'Organization', 'name' => 'SEAT & CUPRA' ],
-            'knowsAbout' => array_column( array_values( al_expertise() ), 0 ),
+            'knowsAbout' => array_keys( al_expertise() ),
             'sameAs' => [ AL_LINKEDIN, AL_X, 'https://ckboo.es/' ],
         ] ) . '</script>' . "\n";
     }

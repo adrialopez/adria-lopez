@@ -3,27 +3,20 @@
 
 function al_pages() {
     return [
-        'about' => [ 'nav' => 'About', 'title' => 'About Adrià López | Marketing, Data & Technology', 'desc' => 'My career has evolved alongside digital marketing itself: marketing strategy, media, data, analytics and technology since 2007.' ],
-        'expertise' => [ 'nav' => 'Expertise', 'title' => 'Expertise | Digital Marketing Strategy, Data & MarTech', 'desc' => 'Marketing and media strategy, data-driven marketing, analytics and measurement, MarTech, AI and automation, and eCommerce.' ],
-        'experience' => [ 'nav' => 'Experience', 'title' => 'Experience | Adrià López', 'desc' => 'Global Digital Media Lead at SEAT & CUPRA. Previously data-driven marketing, digital analytics, SEO and online marketing.' ],
+        'about' => [ 'nav' => 'About', 'title' => 'About Adrià López | Marketing, Data & Technology', 'desc' => 'Digital marketing since 2007: media, data, analytics, MarTech and eCommerce. Currently Global Digital Media Lead at SEAT & CUPRA.' ],
         'speaking-teaching' => [ 'nav' => 'Speaking & Teaching', 'title' => 'Speaking & Teaching | Adrià López', 'desc' => 'Conferences, industry events and postgraduate teaching on digital marketing, data and marketing analytics.' ],
-        'consulting' => [ 'nav' => 'Consulting & Projects', 'title' => 'Digital Marketing Consultant | Consulting & Projects', 'desc' => 'Independent consulting on digital strategy and transformation, eCommerce, marketing technology, AI and automation.' ],
+        'consulting' => [ 'nav' => 'Projects', 'title' => 'Ecommerce & Digital Projects | Adrià López', 'desc' => 'Online stores for B2B and B2C, integrations, mobile apps and growth: Shopify, WooCommerce and PrestaShop.' ],
         'contact' => [ 'nav' => 'Contact', 'title' => 'Contact | Adrià López', 'desc' => 'Strategic expertise, speaking, educational collaborations and digital projects. Get in touch.' ],
     ];
 }
 
 function al_expertise() {
     return [
-        'media' => [ 'Marketing & Media Strategy', 'Connecting business objectives with marketing strategy and media execution.',
-            [ 'Digital marketing strategy', 'Full-funnel marketing planning', 'Brand and performance integration', 'Global media strategy and operations', 'Paid media strategy', 'Programmatic advertising', 'Paid social and search', 'Retail media', 'Media investment optimisation', 'Media agency management and governance', 'International market coordination' ] ],
-        'data' => [ 'Data-Driven Marketing', 'Using data to understand audiences, improve marketing activation and create more relevant customer experiences.',
-            [ 'First-party data strategy', 'Customer Data Platforms (CDP)', 'Audience segmentation and activation', 'Data Management Platforms (DMP)', 'CRM and marketing integration', 'Audience intelligence', 'Personalisation strategies', 'Data governance', 'Marketing data architecture', 'Customer journey optimisation' ] ],
-        'analytics' => [ 'Analytics & Measurement', 'Building measurement frameworks that turn marketing data into better business decisions.',
-            [ 'Marketing analytics strategy', 'Google Analytics 4', 'Marketing Mix Modelling (MMM)', 'Attribution modelling', 'Media effectiveness', 'Campaign measurement', 'Tagging and tracking governance', 'Server-side measurement', 'Unified reporting and dashboards', 'Performance analysis and optimisation', 'Marketing investment measurement' ] ],
-        'martech' => [ 'MarTech, AI & Automation', 'Connecting technology, automation and artificial intelligence to improve marketing capabilities and operational efficiency.',
-            [ 'Marketing technology strategy', 'MarTech ecosystem architecture', 'Platform integration', 'Marketing automation', 'AI applied to marketing', 'Generative AI workflows', 'AI agents and LLM-based solutions', 'Data automation', 'Campaign workflow optimisation', 'Digital transformation' ] ],
-        'ecommerce' => [ 'eCommerce & Digital Growth', 'Developing digital business capabilities that improve acquisition, conversion and customer experience.',
-            [ 'eCommerce strategy', 'Shopify and WooCommerce', 'Digital business development', 'Conversion Rate Optimisation (CRO)', 'Acquisition and performance marketing', 'Customer experience optimisation', 'Marketing automation', 'eCommerce analytics', 'Digital platforms and web strategy', 'Growth strategies' ] ],
+        'Marketing & Media Strategy' => 'Digital strategy and global media: programmatic, paid social, search and retail media.',
+        'Data-Driven Marketing' => 'First-party data, CDPs, audience activation and personalisation.',
+        'Analytics & Measurement' => 'GA4, attribution, Marketing Mix Modelling and dashboards.',
+        'MarTech, AI & Automation' => 'Platform integration, marketing automation and AI workflows.',
+        'eCommerce & Digital Growth' => 'Online stores, conversion and acquisition.',
     ];
 }
 
@@ -51,11 +44,9 @@ function al_events() {
 
 function al_services() {
     return [
-        [ 'Digital Strategy & Transformation', 'Strategy · Digital Marketing · Transformation', 'Helping organisations understand their digital capabilities, identify opportunities and develop strategies that support their business objectives.',
-            [ 'Digital marketing strategy', 'Digital transformation roadmaps', 'Marketing and media strategy', 'Digital ecosystem assessment', 'Performance frameworks', 'Technology and platform strategy', 'AI integration into business processes' ] ],
-        [ 'eCommerce Strategy & Growth', 'eCommerce · Shopify · WooCommerce · Growth', 'Supporting businesses in building, improving and scaling their digital commerce operations.',
-            [ 'Shopify and WooCommerce projects', 'eCommerce architecture and strategy', 'Conversion optimisation', 'Digital acquisition', 'Analytics and measurement', 'Marketing automation', 'Customer experience', 'Growth strategies' ] ],
-        [ 'MarTech, AI & Automation', 'Marketing Technology · AI · Automation', 'Identifying and implementing technology solutions that improve marketing operations, connect platforms and make businesses more efficient.',
-            [ 'Marketing technology ecosystems', 'Platform integration', 'Data and analytics solutions', 'AI-powered workflows', 'Process automation', 'AI agents and business applications', 'Digital productivity' ] ],
+        'B2B and B2C stores' => 'Shopify, WooCommerce and PrestaShop, including migrations between platforms.',
+        'Integrations & custom development' => 'ERP, logistics, payments and bespoke apps.',
+        'Mobile apps' => 'Your Shopify store on the App Store, with push notifications.',
+        'Growth' => 'SEO, email, automation and AI-generated content.',
     ];
 }
