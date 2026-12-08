@@ -1,0 +1,29 @@
+<?php get_header();
+al_head( 'Speaking & Events', 'Sharing insights on the future of marketing.', [ 'Sharing insights on data-driven marketing, digital media, technology and the intersection of advertising and innovation at industry events and conferences.', 'My experience working with international marketing teams and technology ecosystems provides a practical perspective on how organisations can adapt, innovate and improve their marketing capabilities.' ] );
+$talks = [
+    [ al_image( 'youtube_1_id' ) ?: 'y9lpdtZ4q8g', 'Think Digital Summit 2025' ],
+    [ al_image( 'youtube_2_id' ) ?: 'vfdYca1hkRM', 'How SEAT designed a pioneering 360º privacy strategy' ],
+]; ?>
+<section>
+  <div class="ck-in">
+    <?php get_template_part( 'template-parts/events' ); ?>
+    <div class="talks-grid">
+      <?php foreach ( $talks as $t ) : ?>
+        <div class="talk-video"><iframe src="https://www.youtube-nocookie.com/embed/<?php echo esc_attr( $t[0] ); ?>" title="<?php echo esc_attr( $t[1] ); ?>" allow="encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe><h3 class="talk-title"><?php echo esc_html( $t[1] ); ?></h3></div>
+      <?php endforeach; ?>
+    </div>
+    <p><a class="ck-pill" href="<?php echo al_url( 'contact' ); ?>">Invite me to speak</a></p>
+  </div>
+</section>
+<section class="al-alt" id="teaching">
+  <div class="ck-in">
+    <p class="section-label">Teaching &amp; Education</p>
+    <h2>Connecting the classroom to the real world of digital marketing.</h2>
+    <p class="al-lead">For more than a decade, I have combined my professional career with teaching, helping the next generation of digital professionals understand how marketing, technology and data work in practice.</p>
+    <p class="al-lead">My approach is based on connecting academic knowledge with real business challenges, industry developments and practical applications.</p>
+    <?php get_template_part( 'template-parts/schools' );
+    al_list( [ 'Digital marketing strategy', 'Data-driven marketing', 'AI applied to marketing', 'Marketing analytics', 'Digital media and performance', 'Marketing technology', 'Business analytics' ], 'al-chips' ); ?>
+    <p><a class="ck-pill" href="<?php echo al_url( 'contact' ); ?>">Academic collaborations &amp; teaching opportunities</a></p>
+  </div>
+</section>
+<?php get_footer(); ?>
