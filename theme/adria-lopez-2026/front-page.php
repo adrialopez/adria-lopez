@@ -3,10 +3,12 @@
   <?php echo al_img( 'hero_image', [ 'class' => 'ck-hero-photo', 'alt' => al_t( 'Adrià López speaking at an event' ), 'fetchpriority' => 'high', 'loading' => 'eager', 'sizes' => '(max-width: 900px) 160vw, 60vw' ] ); ?>
   <div class="ck-hero-tint" aria-hidden="true"></div>
   <div class="al-hero-foot ck-in">
-    <p class="ck-mono"><?php echo esc_html( al_t( 'Digital Marketing · Data Strategy · Media' ) ); ?></p>
+    <p class="ck-mono al-eyebrow"><?php echo esc_html( al_t( 'Digital Marketing · Data Strategy · Media' ) ); ?></p>
     <h1>Adrià <span>López.</span></h1>
+    <div class="al-hero-bot">
     <p class="al-position"><?php echo esc_html( al_t( 'Digital Marketing, Media & Data Strategy.' ) ); ?></p>
     <p class="al-intro"><?php echo esc_html( al_t( 'I help organisations connect marketing strategy, media, data and technology to drive better business outcomes.' ) ); ?></p>
+    </div>
     <div class="ck-cta">
       <a href="<?php echo al_url( 'contact' ); ?>" class="ck-pill ck-pill-solid"><?php echo esc_html( al_t( 'Get in touch' ) ); ?></a>
       <a href="<?php echo al_url( 'about' ); ?>#experience" class="ck-pill"><?php echo esc_html( al_t( 'View experience' ) ); ?></a>
