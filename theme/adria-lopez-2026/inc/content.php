@@ -1,22 +1,23 @@
 <?php
 /** Textos del briefing. Un solo sitio para portada y páginas. */
 
-function al_pages() {
+/** Secciones de la página única: ancla => etiqueta del menú. */
+function al_nav() {
     return [
-        'about' => [ 'nav' => al_t( 'About' ), 'title' => al_t( 'About Adrià López | Marketing, Data & Technology' ), 'desc' => al_t( 'Digital marketing since 2007: media, data, analytics, MarTech and eCommerce. Currently Global Digital Media Lead at SEAT & CUPRA.' ) ],
-        'speaking-teaching' => [ 'nav' => al_t( 'Speaking & Teaching' ), 'title' => al_t( 'Speaking & Teaching | Adrià López' ), 'desc' => al_t( 'Conferences, industry events and postgraduate teaching on digital marketing, data and marketing analytics.' ) ],
-        'consulting' => [ 'nav' => al_t( 'Projects' ), 'title' => al_t( 'Ecommerce & Digital Projects | Adrià López' ), 'desc' => al_t( 'Online stores, Odoo, Moodle, integrations and mobile apps: Shopify, WooCommerce and PrestaShop projects.' ) ],
-        'contact' => [ 'nav' => al_t( 'Contact' ), 'title' => al_t( 'Contact | Adrià López' ), 'desc' => al_t( 'Strategic expertise, speaking, educational collaborations and digital projects. Get in touch.' ) ],
+        'expertise' => al_t( 'Expertise' ),
+        'about' => al_t( 'About' ),
+        'projects' => al_t( 'Projects' ),
+        'speaking' => al_t( 'Speaking & Teaching' ),
+        'contact' => al_t( 'Contact' ),
     ];
 }
 
+/** Los tres pilares: título => [descripción, etiquetas]. */
 function al_expertise() {
     return [
-        al_t( 'Marketing & Media Strategy' ) => al_t( 'Digital strategy and global media: programmatic, paid social, search and retail media.' ),
-        al_t( 'Data-Driven Marketing' ) => al_t( 'First-party data, CDPs, audience activation and personalisation.' ),
-        al_t( 'Analytics & Measurement' ) => al_t( 'GA4, attribution, Marketing Mix Modelling and dashboards.' ),
-        al_t( 'MarTech, AI & Automation' ) => al_t( 'Platform integration, marketing automation and AI workflows.' ),
-        al_t( 'eCommerce & Digital Growth' ) => al_t( 'Online stores, conversion and acquisition.' ),
+        al_t( 'Ecommerce' ) => [ al_t( 'Online stores that sell, for B2B and B2C.' ), [ al_t( 'Shopify, WooCommerce and PrestaShop' ), al_t( 'B2B and B2C in the same store' ), al_t( 'Migrations between platforms' ), al_t( 'ERP, logistics and payments' ), al_t( 'Conversion optimisation' ), al_t( 'Mobile apps for Shopify' ) ] ],
+        al_t( 'Digital Marketing' ) => [ al_t( 'Strategy and media, from planning to results.' ), [ al_t( 'Digital marketing strategy' ), al_t( 'Global media: programmatic, paid social, search and retail media' ), al_t( 'Media agencies and governance' ), al_t( 'SEO and email marketing' ), al_t( 'Brand and performance' ) ] ],
+        al_t( 'Data & AI' ) => [ al_t( 'Data, measurement and AI that make marketing work better.' ), [ al_t( 'First-party data and CDPs' ), al_t( 'Analytics, GA4 and attribution' ), al_t( 'Marketing Mix Modelling' ), al_t( 'Dashboards and automated reporting' ), al_t( 'MarTech integration and automation' ), al_t( 'Generative AI workflows and AI agents' ) ] ],
     ];
 }
 

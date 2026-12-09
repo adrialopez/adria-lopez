@@ -1,9 +1,9 @@
 <?php
 function al_meta() {
     if ( is_front_page() ) {
-        return [ 'title' => al_t( 'Adrià López | Digital Marketing, Media & Data Strategy' ), 'desc' => al_t( 'Digital marketing professional with 20+ years of experience in global media, data-driven marketing, analytics, MarTech and digital transformation.' ) ];
+        return [ 'title' => al_t( 'Adrià López | Ecommerce, Digital Marketing, Data & AI' ), 'desc' => al_t( 'Ecommerce, digital marketing and data & AI professional with 20+ years of experience. Global Digital Media Lead at SEAT & CUPRA; I also build online stores.' ) ];
     }
-    return is_page() ? ( al_pages()[ get_post_field( 'post_name', get_queried_object_id() ) ] ?? null ) : null;
+    return null;
 }
 
 add_filter( 'pre_get_document_title', function ( $t ) {

@@ -1,11 +1,11 @@
-<?php get_header();
+<?php
 $form = current( get_posts( [ 'post_type' => 'wpcf7_contact_form', 'title' => 'es' === al_lang() ? 'Contacto 2026' : 'Contact 2026', 'numberposts' => 1 ] ) )
      ?: current( get_posts( [ 'post_type' => 'wpcf7_contact_form', 'title' => 'Contact', 'numberposts' => 1 ] ) ); ?>
-<section class="contact al-contact-page">
+<section class="contact al-contact-page" id="contact">
   <div class="ck-in contact-grid">
     <div>
       <p class="section-label"><?php echo esc_html( al_t( 'Contact' ) ); ?></p>
-      <h1><?php echo esc_html( al_t( 'Let\'s work together.' ) ); ?></h1>
+      <h2 class="al-sec-h"><?php echo esc_html( al_t( 'Let\'s work together.' ) ); ?></h2>
       <p class="al-lead"><?php echo esc_html( al_t( 'Whether you\'re looking for strategic expertise, a speaker for your next event, an educational collaboration or support with a digital project, I\'d be happy to hear from you.' ) ); ?></p>
       <p class="al-lead"><?php echo esc_html( al_t( 'Let\'s connect and explore how we can work together.' ) ); ?></p>
       <div class="contact-links">
@@ -20,4 +20,3 @@ $form = current( get_posts( [ 'post_type' => 'wpcf7_contact_form', 'title' => 'e
     </div>
   </div>
 </section>
-<?php get_footer(); ?>

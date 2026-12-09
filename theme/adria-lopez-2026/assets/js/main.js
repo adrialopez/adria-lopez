@@ -50,11 +50,30 @@
     window.addEventListener('resize', function () { if (window.innerWidth >= 1280) { closeMenu(false); } });
   }
 
+  // Menú: marca la sección que se está viendo.
+  var navLinks = document.querySelectorAll('#ck-nav a[href^="#"]');
+  if (navLinks.length && 'IntersectionObserver' in window) {
+    var spy = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) { return; }
+        navLinks.forEach(function (a) {
+          if (a.getAttribute('href') === '#' + entry.target.id) { a.setAttribute('aria-current', 'true'); } else { a.removeAttribute('aria-current'); }
+        });
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    document.querySelectorAll('section[id]').forEach(function (s) { spy.observe(s); });
+  }
+
+  // El cambio de idioma conserva la sección.
+  var langLink = document.querySelector('.al-lang');
+  if (langLink) { langLink.addEventListener('click', function () { if (location.hash) { langLink.href = langLink.href.split('#')[0] + location.hash; } }); }
+
   // Smooth scroll for in-page anchors (keeps clear of the fixed header).
   document.querySelectorAll('a[href^="#"]').forEach(function (link) {
     link.addEventListener('click', function (e) {
       var hash = link.getAttribute('href');
       if (!hash || hash === '#') { return; }
+      if (hash === '#top') { e.preventDefault(); window.scrollTo({ top: 0, behavior: reduceMotion ? 'auto' : 'smooth' }); return; }
       var target = document.querySelector(hash);
       if (target) {
         e.preventDefault();

@@ -104,4 +104,12 @@ return [
     'Cookie settings' => 'Configurar cookies',
     'Adrià López | Digital Marketing, Media & Data Strategy' => 'Adrià López | Estrategia de marketing digital, medios y datos',
     'Digital marketing professional with 20+ years of experience in global media, data-driven marketing, analytics, MarTech and digital transformation.' => 'Profesional del marketing digital con más de 20 años de experiencia en medios globales, datos, analítica, MarTech y transformación digital.',
+    'Building and transforming digital marketing capabilities.' => 'Construir y transformar capacidades de marketing digital.',
+    'Ecommerce · Digital Marketing · Data & AI' => 'Ecommerce · Marketing digital · Datos e IA',
+    'Ecommerce, Digital Marketing, Data & AI.' => 'Ecommerce, marketing digital, datos e IA.',
+    'I help organisations grow online by connecting ecommerce, digital marketing, data and AI.' => 'Ayudo a las organizaciones a crecer online conectando ecommerce, marketing digital, datos e IA.',
+    'With 20+ years of experience, I combine strategic vision with hands-on expertise in ecommerce, digital marketing, global media, analytics and AI. I have led transformation initiatives, built data-driven marketing capabilities and managed projects across international markets.' => 'Con más de 20 años de experiencia, combino visión estratégica y conocimiento práctico en ecommerce, marketing digital, medios globales, analítica e IA. He liderado procesos de transformación, creado capacidades de marketing basado en datos y gestionado proyectos en mercados internacionales.',
+    'Adrià López | Ecommerce, Digital Marketing, Data & AI' => 'Adrià López | Ecommerce, marketing digital, datos e IA',
+    'Ecommerce, digital marketing and data & AI professional with 20+ years of experience. Global Digital Media Lead at SEAT & CUPRA; I also build online stores.' => 'Profesional de ecommerce, marketing digital y datos e IA con más de 20 años de experiencia. Global Digital Media Lead en SEAT & CUPRA; además creo tiendas online.',
+    'Ecommerce · Digital Marketing · Data & AI · Barcelona' => 'Ecommerce · Marketing digital · Datos e IA · Barcelona',
 ];

@@ -3,7 +3,7 @@
   <div class="ck-in">
     <p class="al-footer-name">Adrià <span>López</span></p>
     <div class="al-footer-row">
-      <span><?php echo esc_html( al_t( 'Digital Marketing · Data Strategy · Media · Barcelona' ) ); ?></span>
+      <span><?php echo esc_html( al_t( 'Ecommerce · Digital Marketing · Data & AI · Barcelona' ) ); ?></span>
       <span class="al-footer-links">
         <a href="<?php echo esc_url( AL_LINKEDIN ); ?>" target="_blank" rel="noopener">LinkedIn</a>
         <a href="<?php echo esc_url( AL_X ); ?>" target="_blank" rel="noopener">X</a>

@@ -1,5 +1,5 @@
 <?php
-define( 'AL_VERSION', '2.3.0' );
+define( 'AL_VERSION', '3.0.1' );
 define( 'AL_EMAIL', 'hola@adria-lopez.com' );
 define( 'AL_LINKEDIN', 'https://linkedin.com/in/adrialopezmolina/' );
 define( 'AL_X', 'https://x.com/adrial_BCN' );
@@ -22,15 +22,6 @@ require_once get_template_directory() . '/inc/seo.php';
 if ( function_exists( 'acf_add_local_field_group' ) ) {
     require_once get_template_directory() . '/inc/acf-fields.php';
 }
-
-// Crea las páginas del menú al activar el tema (no toca las que ya existan).
-add_action( 'after_switch_theme', function () {
-    foreach ( al_pages() as $slug => $p ) {
-        if ( ! get_page_by_path( $slug ) ) {
-            wp_insert_post( [ 'post_type' => 'page', 'post_status' => 'publish', 'post_name' => $slug, 'post_title' => $p['nav'] ] );
-        }
-    }
-} );
 
 /** Imagen editable (campo ACF de la portada). Devuelve '' si no hay. */
 function al_image( $field ) {
@@ -59,15 +50,6 @@ function al_rows( $items ) {
     foreach ( $items as $h => $p ) { echo '<article class="al-row"><h2>' . esc_html( $h ) . '</h2><p>' . esc_html( $p ) . '</p></article>'; }
     echo '</div>';
 }
-
-// Páginas retiradas al simplificar: todo vive en About.
-add_action( 'template_redirect', function () {
-    $path = trim( (string) wp_parse_url( $_SERVER['REQUEST_URI'] ?? '', PHP_URL_PATH ), '/' );
-    if ( in_array( $path, [ 'expertise', 'experience' ], true ) ) {
-        wp_safe_redirect( home_url( '/about/' ), 301 );
-        exit;
-    }
-} );
 
 /** <img> con srcset a partir del campo ACF, para no servir el original en móvil. */
 function al_img( $field, $attr ) {

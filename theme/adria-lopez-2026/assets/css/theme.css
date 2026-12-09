@@ -442,3 +442,26 @@ body.menu-open.home .ck-top { background: transparent; }
 .university-card { flex-direction: column; align-items: flex-start; }
 .uni-logo { width: 180px; height: 44px; max-height: none; object-position: left center; }
 @media (max-width: 900px) { .al-hero-bot .al-intro { margin-bottom: 28px; } }
+
+/* Página única */
+html { scroll-padding-top: 72px; }
+section[id] { scroll-margin-top: 72px; }
+.al-sec-h { font-size: clamp(1.8rem, 4.2vw, 3.6rem); max-width: 22ch; margin: 0 0 28px; }
+.al-sec-h--sm { font-size: clamp(1.4rem, 3vw, 2.4rem); max-width: 26ch; }
+.ck-nav a[aria-current="true"] { color: var(--yellow); }
+section[id] .al-split--photo { margin-block: 40px 56px; }
+.al-plat { margin-top: 48px; padding-top: 40px; border-top: 1px solid var(--line); text-align: center; }
+.al-teaching { margin-top: 88px; padding-top: 56px; border-top: 1px solid var(--line); }
+#speaking .al-events { margin-top: 40px; }
+
+.al-pillars { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; border-top: 1px solid var(--line); border-left: 1px solid var(--line); margin-top: 8px; }
+.al-pillar { padding: 40px 32px 44px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.al-pillar-n { font-family: var(--f-mono); font-size: 12px; letter-spacing: 0.14em; color: var(--yellow); }
+.al-pillar h3 { font-size: clamp(1.6rem, 2.6vw, 2.4rem); margin: 14px 0 12px; }
+.al-pillar > p { margin: 0 0 20px; color: var(--paper); font-size: 1.1rem; font-weight: 500; }
+.al-pillar ul { list-style: none; padding: 0; margin: 0; color: var(--gray-light); font-size: 15px; }
+.al-pillar li { padding: 9px 0; border-top: 1px solid var(--line); }
+@media (max-width: 900px) { .al-pillars { grid-template-columns: minmax(0, 1fr); } .al-pillar { padding: 32px 20px 36px; } }
+.al-pill-list { columns: 1; }
+.al-lead + .al-rows { margin-top: 32px; }
+.al-sec-h--sm { margin-top: 64px; }

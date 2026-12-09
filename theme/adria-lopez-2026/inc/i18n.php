@@ -1,10 +1,6 @@
 <?php
 /** Dos idiomas sin plugins: inglés en la raíz, castellano bajo /es/ con las mismas plantillas. */
 
-function al_slugs_es() {
-    return [ '' => 'es', 'about' => 'es/sobre-mi', 'speaking-teaching' => 'es/ponencias-docencia', 'consulting' => 'es/proyectos', 'contact' => 'es/contacto' ];
-}
-
 function al_lang() {
     return 'es' === get_query_var( 'al_lang' ) ? 'es' : 'en';
 }
@@ -17,31 +13,40 @@ function al_t( $s ) {
     return $es[ $s ] ?? $s;
 }
 
-function al_url( $slug = '', $lang = null ) {
+function al_url( $anchor = '', $lang = null ) {
     $lang = $lang ?: al_lang();
-    $path = 'es' === $lang ? al_slugs_es()[ $slug ] : $slug;
-    return esc_url( home_url( $path ? '/' . $path . '/' : '/' ) );
+    return esc_url( home_url( 'es' === $lang ? '/es/' : '/' ) . ( $anchor ? '#' . $anchor : '' ) );
 }
 
-/** Slug (inglés) de la página actual: '' portada, null si no es una de las del menú. */
+/** Enlace a una sección: ancla simple en la portada, URL completa en el resto. */
+function al_anchor( $anchor ) {
+    return is_front_page() ? '#' . $anchor : al_url( $anchor );
+}
+
 function al_current() {
-    if ( is_front_page() ) { return ''; }
-    if ( ! is_page() ) { return null; }
-    $slug = get_post_field( 'post_name', get_queried_object_id() );
-    return isset( al_slugs_es()[ $slug ] ) ? $slug : null;
+    return is_front_page() ? '' : null;
 }
 
 add_filter( 'query_vars', function ( $v ) { $v[] = 'al_lang'; return $v; } );
 
 add_action( 'init', function () {
-    $front = (int) get_option( 'page_on_front' );
-    foreach ( al_slugs_es() as $slug => $path ) {
-        $q = $slug ? 'pagename=' . $slug : 'page_id=' . $front;
-        add_rewrite_rule( '^' . $path . '/?$', 'index.php?' . $q . '&al_lang=es', 'top' );
-    }
+    add_rewrite_rule( '^es/?$', 'index.php?page_id=' . (int) get_option( 'page_on_front' ) . '&al_lang=es', 'top' );
     if ( get_option( 'al_rewrite' ) !== AL_VERSION ) {
         flush_rewrite_rules( false );
         update_option( 'al_rewrite', AL_VERSION );
+    }
+} );
+
+// Las páginas sueltas de antes ya son secciones de la portada: redirigen con 301.
+add_action( 'template_redirect', function () {
+    static $map = [
+        'about' => 'about', 'expertise' => 'expertise', 'experience' => 'about', 'consulting' => 'projects', 'speaking-teaching' => 'speaking', 'contact' => 'contact',
+        'es/sobre-mi' => 'about', 'es/proyectos' => 'projects', 'es/ponencias-docencia' => 'speaking', 'es/contacto' => 'contact',
+    ];
+    $path = trim( (string) wp_parse_url( $_SERVER['REQUEST_URI'] ?? '', PHP_URL_PATH ), '/' );
+    if ( isset( $map[ $path ] ) ) {
+        wp_redirect( al_url( $map[ $path ], 0 === strpos( $path, 'es/' ) ? 'es' : 'en' ), 301 );
+        exit;
     }
 } );
 
@@ -59,7 +64,7 @@ add_action( 'init', function () {
     wp_register_sitemap_provider( 'es', new class extends WP_Sitemaps_Provider {
         public function __construct() { $this->name = 'es'; $this->object_type = 'es'; }
         public function get_url_list( $page_num, $object_subtype = '' ) {
-            return array_map( function ( $s ) { return [ 'loc' => al_url( $s, 'es' ) ]; }, array_keys( al_slugs_es() ) );
+            return [ [ 'loc' => al_url( '', 'es' ) ] ];
         }
         public function get_max_num_pages( $object_subtype = '' ) { return 1; }
     } );

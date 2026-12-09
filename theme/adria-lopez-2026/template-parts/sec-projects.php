@@ -1,7 +1,11 @@
-<?php get_header();
-al_head( al_t( 'Projects' ), al_t( 'Ecommerce & digital projects.' ), al_t( 'Alongside my corporate career, I build online stores and the systems behind them.' ) ); ?>
-<section><div class="ck-in"><?php al_rows( al_services() ); ?></div></section>
-<section class="logos-strip">
+<section id="projects">
+  <div class="ck-in">
+    <p class="section-label"><?php echo esc_html( al_t( 'Projects' ) ); ?></p>
+    <h2 class="al-sec-h"><?php echo esc_html( al_t( 'Ecommerce & digital projects.' ) ); ?></h2>
+    <p class="al-lead"><?php echo esc_html( al_t( 'Alongside my corporate career, I build online stores and the systems behind them.' ) ); ?></p>
+    <?php al_rows( al_services() ); ?>
+  </div>
+  <div class="al-plat">
   <div class="ck-in">
     <p class="logos-label"><?php echo esc_html( al_t( 'Platforms' ) ); ?></p>
     <ul class="al-platforms">
@@ -10,5 +14,5 @@ al_head( al_t( 'Projects' ), al_t( 'Ecommerce & digital projects.' ), al_t( 'Alo
       <?php endforeach; ?>
     </ul>
   </div>
+</div>
 </section>
-<?php get_template_part( 'template-parts/cta' ); get_footer(); ?>
